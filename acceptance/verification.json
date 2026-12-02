@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-02",
+  "source": "口红_副本.jpg",
+  "uploadTest": {
+    "originalBytes": 6817011,
+    "compressedDisplay": "296 KB"
+  },
+  "realDifyRun": {
+    "job": "113fbd00-08c3-40c7-8441-7861fd790885",
+    "ratio": "1:1",
+    "scene": "两种都要",
+    "count": 2,
+    "durationSeconds": 123.648,
+    "outputs": [
+      {
+        "file": "口红-商品展示.png",
+        "width": 1024,
+        "height": 1024
+      },
+      {
+        "file": "口红-人机交互.png",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "checks": {
+    "typecheck": "passed",
+    "build": "passed",
+    "browserMobile": "passed",
+    "browserImagePreview": "passed",
+    "downloadSHA256Match": true,
+    "privateDataDirectAccess": 403,
+    "clientCredentialMatches": 0,
+    "exactAspectRatios": "1:1 unchanged; 9:16 corrected to 756x1344"
+  },
+  "automatedTests": "none, as requested"
+}
